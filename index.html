@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fletch : puzzle de flèches gratuit sur Android</title>
+<meta name="description" content="Fletch, un casse-tête de flèches gratuit pour Android : libère chaque flèche dans le bon ordre. Sans chrono, hors ligne, en 6 langues.">
+<meta property="og:title" content="Fletch : puzzle de flèches gratuit sur Android">
+<meta property="og:description" content="Libère chaque flèche dans le bon ordre. Gratuit, sans chrono, hors ligne, en 6 langues.">
+<meta property="og:image" content="https://i.ytimg.com/vi/8uBcwjNT7F0/hqdefault.jpg">
+<meta property="og:url" content="https://marcio198555.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://marcio198555.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Fletch: Arrow Escape Puzzle","operatingSystem":"Android","applicationCategory":"GameApplication","inLanguage":["fr","en","pt","es","de","it"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CHF"},"author":{"@type":"Person","name":"Marcio Mota"},"url":"https://play.google.com/store/apps/details?id=com.motagames.arrows"}</script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10142b;--ink:#eef0fb;--mute:#b4bbe2;--y:#f5b83d;--b:#3aa8e8;--g:#33c27a;--p:#ef5a78}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif}
+a{color:var(--y)}.w{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;padding:14px 0}
+nav button{background:none;border:1px solid #2c3360;color:var(--mute);border-radius:16px;min-height:36px;padding:0 12px;font:600 13px Inter,sans-serif;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center;padding:10px 0 40px}
+h1{font:700 clamp(40px,7vw,72px)/1.02 Poppins,sans-serif;margin:0}h1 b{color:var(--y)}
+.tag{font-size:20px;color:var(--mute);margin:14px 0 22px}
+.cta{display:inline-block;background:var(--y);color:#1a1630;text-decoration:none;font:700 18px Poppins,sans-serif;padding:15px 26px;border-radius:40px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.chips span{border:1px solid #2c3360;border-radius:14px;padding:4px 12px;font-size:14px;color:var(--mute)}
+.vid{aspect-ratio:9/16;max-height:620px;width:100%;max-width:350px;justify-self:center;border:0;border-radius:22px;background:#000}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding:10px 0 40px}
+.f div{background:#171c3b;border-radius:16px;padding:18px;border-top:4px solid var(--c)}
+.f h2{font:600 18px Poppins,sans-serif;margin:0 0 6px}.f p{margin:0;color:var(--mute);font-size:15px}
+footer{border-top:1px solid #262c52;padding:22px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.vid{max-height:520px}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav id="langs" aria-label="Langue"></nav>
+<section class="hero">
+<div>
+<h1><b>Fletch</b><br><span id="h"></span></h1>
+<p class="tag" id="t"></p>
+<a class="cta" id="cta" href="https://play.google.com/store/apps/details?id=com.motagames.arrows"></a>
+<div class="chips" id="chips"></div>
+</div>
+<iframe class="vid" src="https://www.youtube-nocookie.com/embed/8uBcwjNT7F0" title="Fletch" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</section>
+<section class="f" id="feat"></section>
+<footer><span id="ft"></span> · <a href="https://marcio198555.github.io/marcio-mota-tech/fletch/privacy.html" id="pv"></a> · marcio.m1985@gmail.com</footer>
+</div>
+<script>
+{
+const L={
+fr:{h:"puzzle de flèches",t:"Libère chaque flèche dans le bon ordre, sans qu'elles se bloquent. Quelques minutes calmes par jour pour faire travailler ton cerveau.",cta:"Jouer gratuitement sur Google Play",c:["Gratuit","Sans chrono","Hors ligne","6 langues"],f:[["Vois avant de jouer","Un appui long montre le chemin d'une flèche, gratuitement."],["Toujours une solution","Chaque plateau est construit à partir d'une vraie solution."],["Sans fin","Niveaux illimités, plateaux en cœur, étoile ou anneau, défi du jour."],["Pubs discrètes","Jamais au milieu d'un niveau."]],ft:"Fletch, un jeu de Marcio Mota (Suisse)",pv:"Confidentialité"},
+en:{h:"arrow puzzle",t:"Free every arrow in the right order without blocking each other. A few calm minutes a day to keep your mind sharp.",cta:"Play free on Google Play",c:["Free","No timer","Offline","6 languages"],f:[["See before you tap","Press and hold an arrow to preview its path, for free."],["Always solvable","Every board is built from a real solution."],["Endless","Unlimited levels, heart, star and ring boards, a daily challenge."],["Quiet ads","Never in the middle of a level."]],ft:"Fletch, a game by Marcio Mota (Switzerland)",pv:"Privacy"},
+pt:{h:"puzzle de setas",t:"Liberta cada seta pela ordem certa, sem que se bloqueiem. Uns minutos calmos por dia para exercitar o cérebro.",cta:"Jogar grátis na Google Play",c:["Grátis","Sem relógio","Offline","6 línguas"],f:[["Vê antes de tocar","Um toque longo mostra o caminho de uma seta, grátis."],["Sempre com solução","Cada tabuleiro é criado a partir de uma solução real."],["Sem fim","Níveis ilimitados, tabuleiros em coração, estrela ou anel, desafio diário."],["Anúncios discretos","Nunca a meio de um nível."]],ft:"Fletch, um jogo de Marcio Mota (Suíça)",pv:"Privacidade"},
+es:{h:"puzle de flechas",t:"Libera cada flecha en el orden correcto, sin que se bloqueen. Unos minutos tranquilos al día para ejercitar la mente.",cta:"Jugar gratis en Google Play",c:["Gratis","Sin cronómetro","Sin conexión","6 idiomas"],f:[["Mira antes de tocar","Una pulsación larga muestra el recorrido de una flecha, gratis."],["Siempre con solución","Cada tablero se crea a partir de una solución real."],["Sin fin","Niveles ilimitados, tableros de corazón, estrella o anillo, reto diario."],["Anuncios discretos","Nunca en mitad de un nivel."]],ft:"Fletch, un juego de Marcio Mota (Suiza)",pv:"Privacidad"},
+de:{h:"Pfeil-Rätsel",t:"Befreie jeden Pfeil in der richtigen Reihenfolge, ohne dass sie sich blockieren. Ein paar ruhige Minuten am Tag fürs Gehirn.",cta:"Kostenlos bei Google Play spielen",c:["Kostenlos","Kein Timer","Offline","6 Sprachen"],f:[["Erst schauen, dann tippen","Lange drücken zeigt den Weg eines Pfeils, kostenlos."],["Immer lösbar","Jedes Spielfeld entsteht aus einer echten Lösung."],["Endlos","Unbegrenzte Level, Herz-, Stern- und Ringfelder, tägliche Herausforderung."],["Dezente Werbung","Nie mitten in einem Level."]],ft:"Fletch, ein Spiel von Marcio Mota (Schweiz)",pv:"Datenschutz"},
+it:{h:"puzzle di frecce",t:"Libera ogni freccia nell'ordine giusto, senza che si blocchino. Pochi minuti tranquilli al giorno per allenare la mente.",cta:"Gioca gratis su Google Play",c:["Gratis","Senza timer","Offline","6 lingue"],f:[["Guarda prima di toccare","Tenendo premuta una freccia vedi il suo percorso, gratis."],["Sempre risolvibile","Ogni tabellone nasce da una soluzione reale."],["Infinito","Livelli illimitati, tabelloni a cuore, stella o anello, sfida giornaliera."],["Pubblicità discreta","Mai a metà di un livello."]],ft:"Fletch, un gioco di Marcio Mota (Svizzera)",pv:"Privacy"}};
+const C=["#3aa8e8","#33c27a","#ef5a78","#f5b83d"];
+const N={fr:"FR",en:"EN",pt:"PT",es:"ES",de:"DE",it:"IT"};
+function set(k){const d=L[k];document.documentElement.lang=k;h.textContent=d.h;t.textContent=d.t;cta.textContent=d.cta;chips.innerHTML="";d.c.forEach(x=>{const s=document.createElement("span");s.textContent=x;chips.appendChild(s)});feat.innerHTML="";d.f.forEach((x,i)=>{const e=document.createElement("div");e.style.setProperty("--c",C[i]);const a=document.createElement("h2");a.textContent=x[0];const p=document.createElement("p");p.textContent=x[1];e.append(a,p);feat.appendChild(e)});ft.textContent=d.ft;pv.textContent=d.pv;document.querySelectorAll("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k==k))}
+const h=document.getElementById("h"),t=document.getElementById("t"),cta=document.getElementById("cta"),chips=document.getElementById("chips"),feat=document.getElementById("feat"),ft=document.getElementById("ft"),pv=document.getElementById("pv"),nav=document.getElementById("langs");
+Object.keys(L).forEach(k=>{const b=document.createElement("button");b.type="button";b.dataset.k=k;b.textContent=N[k];b.onclick=()=>set(k);nav.appendChild(b)});
+const q=(new URLSearchParams(location.search).get("lang")||(navigator.language||"fr").slice(0,2)).toLowerCase();
+set(L[q]?q:"en");
+}
+</script>
+</body>
+</html>

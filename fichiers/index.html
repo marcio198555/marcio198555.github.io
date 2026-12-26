@@ -23,13 +23,45 @@ h2{margin:30px 0 12px;font-size:22px;line-height:1.2}
 .big{background:#ffd047;border:0;box-shadow:0 4px 0 #d9a41e}
 .big small{color:#4a3a10}
 .big b{font-size:20px}
+.tip{margin:18px 2px 8px;font-size:16px}
 </style>
 </head>
 <body>
 <header><h1>Fletch 3.0 : les fichiers</h1><p>Touche un fichier, il se télécharge.</p></header>
 <main>
 <h2>Pour Google Play</h2>
-<a class="f big" href="https://raw.githubusercontent.com/marcio198555/marcio-mota-tech/fletch-3.0.1/Fletch-3.0.1.aab"><b>Fletch-3.0.1.aab</b><small>le jeu, 95 Mo</small></a>
+<a class="f big" id="dl" href="Fletch-3.0.1.aab" download="Fletch-3.0.1.aab"><b>Télécharger Fletch 3.0.1</b><small>le jeu, 95 Mo</small></a>
+<p class="tip">Rien ne se passe ? Essaie dans cet ordre :</p>
+<a class="f" href="intent://marcio198555.github.io/fichiers/#Intent;scheme=https;package=com.android.chrome;end"><b>1. Ouvrir cette page dans Chrome</b><small>puis touche le bouton jaune</small></a>
+<a class="f" id="alt" href="#"><b>2. Télécharger autrement</b><small id="how">avec un compteur, garde la page ouverte</small></a>
+<script>
+document.getElementById('alt').addEventListener('click', async function (e) {
+  e.preventDefault();
+  var how = document.getElementById('how');
+  if (this.dataset.on) return;
+  this.dataset.on = 1;
+  try {
+    var r = await fetch('Fletch-3.0.1.aab');
+    if (!r.ok) throw new Error(r.status);
+    var all = 95018751, got = 0, parts = [], rd = r.body.getReader();
+    for (;;) {
+      var c = await rd.read();
+      if (c.done) break;
+      parts.push(c.value); got += c.value.length;
+      how.textContent = Math.min(100, Math.round(got / all * 100)) + ' %';
+    }
+    if (got !== all) throw new Error('taille');
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob(parts, { type: 'application/octet-stream' }));
+    a.download = 'Fletch-3.0.1.aab';
+    document.body.appendChild(a); a.click(); a.remove();
+    how.textContent = 'Fini : le fichier est dans tes Téléchargements.';
+  } catch (x) {
+    how.textContent = 'Coupure. Vérifie le Wi-Fi et la place libre, puis touche encore.';
+  }
+  delete this.dataset.on;
+});
+</script>
 <h2>Pour Game Jolt</h2>
 <a class="f" href="Fletch-bandeau.jpg" download><b>Fletch-bandeau.jpg</b><small>image</small></a>
 <a class="f" href="Fletch-vignette.jpg" download><b>Fletch-vignette.jpg</b><small>image</small></a>

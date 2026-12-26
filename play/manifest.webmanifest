@@ -2,7 +2,7 @@
  "id": "/play/",
  "name": "Fletch",
  "short_name": "Fletch",
- "description": "Play the Fletch arrow puzzle right now in your browser: free every arrow, uncover hidden pictures, challenge a friend. No timer, nothing to install.",
+ "description": "Play the Fletch arrow puzzle right now in your browser: every arrow plays a note, every finished picture wakes up a clay toy that sings. No timer, nothing to install.",
  "scope": "/play/",
  "display": "standalone",
  "background_color": "#0B1026",

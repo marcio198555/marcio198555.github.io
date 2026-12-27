@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Fletch 3.0 : les fichiers</title>
+<title>Fletch 4.0 : les fichiers</title>
 <style>
 :root{color-scheme:light}
 *{box-sizing:border-box}
@@ -24,13 +24,14 @@ h2{margin:30px 0 12px;font-size:22px;line-height:1.2}
 .big small{color:#4a3a10}
 .big b{font-size:20px}
 .tip{margin:18px 2px 8px;font-size:16px}
+#notes{margin:10px 0;padding:12px 14px;border-radius:14px;background:#fff;border:1px solid #e9e2cb;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto}
 </style>
 </head>
 <body>
-<header><h1>Fletch 3.0 : les fichiers</h1><p>Touche un fichier, il se télécharge.</p></header>
+<header><h1>Fletch 4.0 : les fichiers</h1><p>Touche un fichier, il se télécharge.</p></header>
 <main>
 <h2>Pour Google Play</h2>
-<a class="f big" id="dl" href="Fletch-3.0.2.aab" download="Fletch-3.0.2.aab"><b>Télécharger Fletch 3.0.2</b><small>le jeu, 95 Mo</small></a>
+<a class="f big" id="dl" href="Fletch-4.0.0.aab" download="Fletch-4.0.0.aab"><b>Télécharger Fletch 4.0.0</b><small>le jeu, 99 Mo</small></a>
 <p class="tip">Rien ne se passe ? Essaie dans cet ordre :</p>
 <a class="f" href="intent://marcio198555.github.io/fichiers/#Intent;scheme=https;package=com.android.chrome;end"><b>1. Ouvrir cette page dans Chrome</b><small>puis touche le bouton jaune</small></a>
 <a class="f" id="alt" href="#"><b>2. Télécharger autrement</b><small id="how">avec un compteur, garde la page ouverte</small></a>
@@ -41,9 +42,9 @@ document.getElementById('alt').addEventListener('click', async function (e) {
   if (this.dataset.on) return;
   this.dataset.on = 1;
   try {
-    var r = await fetch('Fletch-3.0.2.aab');
+    var r = await fetch('Fletch-4.0.0.aab');
     if (!r.ok) throw new Error(r.status);
-    var all = 95024956, got = 0, parts = [], rd = r.body.getReader();
+    var all = 99112206, got = 0, parts = [], rd = r.body.getReader();
     for (;;) {
       var c = await rd.read();
       if (c.done) break;
@@ -53,13 +54,100 @@ document.getElementById('alt').addEventListener('click', async function (e) {
     if (got !== all) throw new Error('taille');
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob(parts, { type: 'application/octet-stream' }));
-    a.download = 'Fletch-3.0.2.aab';
+    a.download = 'Fletch-4.0.0.aab';
     document.body.appendChild(a); a.click(); a.remove();
     how.textContent = 'Fini : le fichier est dans tes Téléchargements.';
   } catch (x) {
     how.textContent = 'Coupure. Vérifie le Wi-Fi et la place libre, puis touche encore.';
   }
   delete this.dataset.on;
+});
+</script>
+<h2>Le texte des nouveautés</h2>
+<p class="tip">Pour la case « Notes de version » de Google Play (8 langues d'un coup).</p>
+<a class="f" id="copy" href="#"><b>Copier le texte</b><small id="copied">puis colle-le dans Google Play</small></a>
+<pre id="notes">&lt;en-US&gt;
+Fletch 4.0: play your way!
+• 2D or 3D: flat boards as always, or eggs and spheres you turn with your finger
+• Two styles: Family (meadow and little animals) or Pure (stone, gold, calm)
+• Four difficulty levels: Easy, Medium, Hard, Expert
+• New music and special effects
+• In 3D, hold an arrow to see where it goes
+• Fix: after an ad, the screen could flicker or stay white on some phones
+&lt;/en-US&gt;
+&lt;fr-FR&gt;
+Fletch 4.0 : joue à ta façon !
+• 2D ou 3D : les plateaux de toujours, ou des œufs et des sphères à tourner du doigt
+• Deux styles : Famille (prairie et petits animaux) ou Pur (pierre, or, calme)
+• Quatre difficultés : Facile, Moyen, Difficile, Expert
+• Nouvelle musique et effets spéciaux
+• En 3D, garde le doigt sur une flèche pour voir où elle va
+• Correction : après une pub, l'écran pouvait clignoter ou rester blanc sur certains téléphones
+&lt;/fr-FR&gt;
+&lt;de-DE&gt;
+Fletch 4.0: Spiel, wie du willst!
+• 2D oder 3D: flache Felder wie immer, oder Eier und Kugeln, die du mit dem Finger drehst
+• Zwei Stile: Familie (Wiese und kleine Tiere) oder Pur (Stein, Gold, Ruhe)
+• Vier Schwierigkeiten: Leicht, Mittel, Schwer, Experte
+• Neue Musik und Spezialeffekte
+• In 3D: Pfeil gedrückt halten und sehen, wohin er fliegt
+• Behoben: Nach einer Werbung konnte der Bildschirm auf manchen Handys flackern oder weiß bleiben
+&lt;/de-DE&gt;
+&lt;es-ES&gt;
+Fletch 4.0: ¡juega a tu manera!
+• 2D o 3D: los tableros de siempre, o huevos y esferas que giras con el dedo
+• Dos estilos: Familia (prado y animalitos) o Puro (piedra, oro, calma)
+• Cuatro dificultades: Fácil, Medio, Difícil, Experto
+• Música nueva y efectos especiales
+• En 3D, mantén el dedo en una flecha para ver adónde va
+• Corregido: después de un anuncio, la pantalla podía parpadear o quedarse en blanco en algunos móviles
+&lt;/es-ES&gt;
+&lt;es-419&gt;
+Fletch 4.0: ¡juega a tu manera!
+• 2D o 3D: los tableros de siempre, o huevos y esferas que giras con el dedo
+• Dos estilos: Familia (pradera y animalitos) o Puro (piedra, oro, calma)
+• Cuatro dificultades: Fácil, Medio, Difícil, Experto
+• Música nueva y efectos especiales
+• En 3D, mantén el dedo en una flecha para ver adónde va
+• Corregido: después de un anuncio, la pantalla podía parpadear o quedarse en blanco en algunos celulares
+&lt;/es-419&gt;
+&lt;pt-PT&gt;
+Fletch 4.0: joga à tua maneira!
+• 2D ou 3D: os tabuleiros de sempre, ou ovos e esferas que rodas com o dedo
+• Dois estilos: Família (prado e animaizinhos) ou Puro (pedra, ouro, calma)
+• Quatro dificuldades: Fácil, Médio, Difícil, Perito
+• Música nova e efeitos especiais
+• Em 3D, mantém o dedo numa seta para ver para onde vai
+• Corrigido: depois de um anúncio, o ecrã podia piscar ou ficar branco em alguns telemóveis
+&lt;/pt-PT&gt;
+&lt;pt-BR&gt;
+Fletch 4.0: jogue do seu jeito!
+• 2D ou 3D: os tabuleiros de sempre, ou ovos e esferas que você gira com o dedo
+• Dois estilos: Família (campo e bichinhos) ou Puro (pedra, ouro, calma)
+• Quatro dificuldades: Fácil, Médio, Difícil, Perito
+• Música nova e efeitos especiais
+• Em 3D, segure o dedo em uma seta para ver para onde ela vai
+• Corrigido: depois de um anúncio, a tela podia piscar ou ficar branca em alguns celulares
+&lt;/pt-BR&gt;
+&lt;it-IT&gt;
+Fletch 4.0: gioca a modo tuo!
+• 2D o 3D: le tavole di sempre, oppure uova e sfere che giri con il dito
+• Due stili: Famiglia (prato e animaletti) o Puro (pietra, oro, calma)
+• Quattro difficoltà: Facile, Medio, Difficile, Esperto
+• Nuova musica ed effetti speciali
+• In 3D, tieni il dito su una freccia per vedere dove va
+• Corretto: dopo una pubblicità lo schermo poteva lampeggiare o restare bianco su alcuni telefoni
+&lt;/it-IT&gt;</pre>
+<script>
+document.getElementById('copy').addEventListener('click', async function (e) {
+  e.preventDefault();
+  var t = document.getElementById('notes').textContent, say = document.getElementById('copied');
+  try { await navigator.clipboard.writeText(t); say.textContent = 'Copié.'; }
+  catch (x) {
+    var r = document.createRange(); r.selectNodeContents(document.getElementById('notes'));
+    var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    say.textContent = 'Le texte est sélectionné : touche « Copier ».';
+  }
 });
 </script>
 <h2>Pour Game Jolt</h2>

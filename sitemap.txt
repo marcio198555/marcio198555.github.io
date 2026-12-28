@@ -18,6 +18,12 @@ https://marcio198555.github.io/ko/
 https://marcio198555.github.io/ja/
 https://marcio198555.github.io/zh-cn/
 https://marcio198555.github.io/zh-tw/
+https://marcio198555.github.io/de/guide/
+https://marcio198555.github.io/guide/
+https://marcio198555.github.io/es/guide/
+https://marcio198555.github.io/fr/guide/
+https://marcio198555.github.io/it/guide/
+https://marcio198555.github.io/pt/guide/
 https://marcio198555.github.io/play/
 https://marcio198555.github.io/press/
 https://marcio198555.github.io/made/

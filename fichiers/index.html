@@ -44,7 +44,7 @@ document.getElementById('alt').addEventListener('click', async function (e) {
   try {
     var r = await fetch('Fletch-4.0.2.aab');
     if (!r.ok) throw new Error(r.status);
-    var all = 99205821, got = 0, parts = [], rd = r.body.getReader();
+    var all = 99205793, got = 0, parts = [], rd = r.body.getReader();
     for (;;) {
       var c = await rd.read();
       if (c.done) break;

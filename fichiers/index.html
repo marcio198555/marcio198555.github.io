@@ -31,7 +31,7 @@ h2{margin:30px 0 12px;font-size:22px;line-height:1.2}
 <header><h1>Fletch 4.0 : les fichiers</h1><p>Touche un fichier, il se télécharge.</p></header>
 <main>
 <h2>Pour Google Play</h2>
-<a class="f big" id="dl" href="Fletch-4.0.1.aab" download="Fletch-4.0.1.aab"><b>Télécharger Fletch 4.0.1</b><small>le jeu, 99 Mo</small></a>
+<a class="f big" id="dl" href="Fletch-4.0.2.aab" download="Fletch-4.0.2.aab"><b>Télécharger Fletch 4.0.2</b><small>le jeu, 99 Mo</small></a>
 <p class="tip">Rien ne se passe ? Essaie dans cet ordre :</p>
 <a class="f" href="intent://marcio198555.github.io/fichiers/#Intent;scheme=https;package=com.android.chrome;end"><b>1. Ouvrir cette page dans Chrome</b><small>puis touche le bouton jaune</small></a>
 <a class="f" id="alt" href="#"><b>2. Télécharger autrement</b><small id="how">avec un compteur, garde la page ouverte</small></a>
@@ -42,9 +42,9 @@ document.getElementById('alt').addEventListener('click', async function (e) {
   if (this.dataset.on) return;
   this.dataset.on = 1;
   try {
-    var r = await fetch('Fletch-4.0.1.aab');
+    var r = await fetch('Fletch-4.0.2.aab');
     if (!r.ok) throw new Error(r.status);
-    var all = 99176999, got = 0, parts = [], rd = r.body.getReader();
+    var all = 99205821, got = 0, parts = [], rd = r.body.getReader();
     for (;;) {
       var c = await rd.read();
       if (c.done) break;
@@ -54,7 +54,7 @@ document.getElementById('alt').addEventListener('click', async function (e) {
     if (got !== all) throw new Error('taille');
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob(parts, { type: 'application/octet-stream' }));
-    a.download = 'Fletch-4.0.1.aab';
+    a.download = 'Fletch-4.0.2.aab';
     document.body.appendChild(a); a.click(); a.remove();
     how.textContent = 'Fini : le fichier est dans tes Téléchargements.';
   } catch (x) {

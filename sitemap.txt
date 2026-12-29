@@ -42,6 +42,12 @@ https://marcio198555.github.io/pt/dificil/
 https://marcio198555.github.io/es/dificil/
 https://marcio198555.github.io/de/schwer/
 https://marcio198555.github.io/it/difficile/
+https://marcio198555.github.io/fr/carte-musicale/
+https://marcio198555.github.io/musical-card/
+https://marcio198555.github.io/pt/cartao-musical/
+https://marcio198555.github.io/es/tarjeta-musical/
+https://marcio198555.github.io/de/musikkarte/
+https://marcio198555.github.io/it/biglietto-musicale/
 https://marcio198555.github.io/play/
 https://marcio198555.github.io/press/
 https://marcio198555.github.io/made/

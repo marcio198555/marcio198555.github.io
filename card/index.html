@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fletch: send a musical card</title>
-<script>location.replace('/card/play/?card='+(location.hash.slice(1).match(/^[\w-]*/)[0]||'new'))</script>
+<script>(()=>{const p={"fr":"/fr/carte-musicale/","en":"/musical-card/","pt":"/pt/cartao-musical/","es":"/es/tarjeta-musical/","de":"/de/musikkarte/","it":"/it/biglietto-musicale/"},l=(navigator.language||'en').slice(0,2);location.replace(p[l]||(l==='en'?p.en:'/card/play/?card=new'))})()</script>
 <meta name="description" content="A name in arrows, a song, a clay toy: make a card for a friend, free and without an account.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0C1022">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Fletch: send a musical card">
 <meta property="og:description" content="A name in arrows, a song, a clay toy: make a card for a friend, free and without an account.">
-<meta property="og:image" content="https://marcio198555.github.io/img/cards/birthday.jpg">
+<meta property="og:image" content="https://marcio198555.github.io/img/cards/newyear.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">

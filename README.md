@@ -11,6 +11,23 @@ Every arrow wants out. Tap one whose way is free and it leaves the board. On fla
 
 2D and 3D, four difficulties, more than 400 levels in 20 worlds, 20 languages.
 
+## A musical card with a name
+
+Type the name of a friend: it becomes arrows, every arrow plays a bit of the song, and a clay toy says the wish at the end. For New Year, a birthday, a thank-you. Free, no account, it opens in the browser: **[make a card](https://marcio198555.github.io/card/)**.
+
+## A board every day, sheets to print, hard boards
+
+No account and no ads here either. The sheets are PDF files with answers, free for home and for school.
+
+| | Musical card | Every day | To print | Hard |
+|---|---|---|---|---|
+| English | [Musical card](https://marcio198555.github.io/musical-card/) | [Board of the day](https://marcio198555.github.io/daily/) | [To print](https://marcio198555.github.io/printable/) | [Hard boards](https://marcio198555.github.io/hard/) |
+| Français | [Carte musicale](https://marcio198555.github.io/fr/carte-musicale/) | [Plateau du jour](https://marcio198555.github.io/fr/du-jour/) | [À imprimer](https://marcio198555.github.io/fr/a-imprimer/) | [Plateaux difficiles](https://marcio198555.github.io/fr/difficile/) |
+| Português | [Cartão musical](https://marcio198555.github.io/pt/cartao-musical/) | [Tabuleiro do dia](https://marcio198555.github.io/pt/do-dia/) | [Para imprimir](https://marcio198555.github.io/pt/imprimir/) | [Tabuleiros difíceis](https://marcio198555.github.io/pt/dificil/) |
+| Español | [Tarjeta musical](https://marcio198555.github.io/es/tarjeta-musical/) | [Tablero del día](https://marcio198555.github.io/es/del-dia/) | [Para imprimir](https://marcio198555.github.io/es/imprimir/) | [Tableros difíciles](https://marcio198555.github.io/es/dificil/) |
+| Deutsch | [Musikkarte](https://marcio198555.github.io/de/musikkarte/) | [Feld des Tages](https://marcio198555.github.io/de/taeglich/) | [Zum Ausdrucken](https://marcio198555.github.io/de/ausdrucken/) | [Schwere Felder](https://marcio198555.github.io/de/schwer/) |
+| Italiano | [Biglietto musicale](https://marcio198555.github.io/it/biglietto-musicale/) | [Griglia del giorno](https://marcio198555.github.io/it/del-giorno/) | [Da stampare](https://marcio198555.github.io/it/da-stampare/) | [Griglie difficili](https://marcio198555.github.io/it/difficile/) |
+
 ## How to solve arrow puzzles
 
 Eight tips, each with a small board to play in the page:

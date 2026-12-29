@@ -2,7 +2,7 @@
  "id": "/play/",
  "name": "Fletch",
  "short_name": "Fletch",
- "description": "Play the arrow puzzle game Fletch in your browser, in 2D or 3D: turn the egg, tap the arrows that can leave and see who is inside. Free, no timer, nothing to install.",
+ "description": "Play Fletch in your browser: tap the arrows that can leave, clear flat boards or a 3D egg. Free, no timer, nothing to install.",
  "scope": "/play/",
  "display": "standalone",
  "background_color": "#0B1026",

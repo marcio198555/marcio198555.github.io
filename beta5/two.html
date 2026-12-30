@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>two players</title>
+<style>body{margin:0;background:#222;color:#fff;font:15px/1.4 monospace}iframe{width:292px;height:560px;border:0;margin:2px}pre{white-space:pre-wrap;margin:6px}</style></head><body>
+<div><iframe id="a" src="index.html?debug&ads=off&as=1"></iframe><iframe id="b" src="index.html?debug&ads=off&as=2"></iframe></div><pre id="o">…</pre>
+<script>
+const o=document.getElementById('o'),say=s=>{o.textContent+='\n'+s},wait=ms=>new Promise(r=>setTimeout(r,ms));
+const F=['a','b'].map(i=>document.getElementById(i));
+const W=i=>F[i].contentWindow, D=i=>F[i].contentDocument, G=i=>W(i).__g;
+const press=(i,w)=>{const e=D(i).querySelector(`.du-hub [data-do='${w}'], .du-sheet [data-do='${w}']`);if(!e)throw new Error('no button '+w+' in '+i);e.click()};
+const state=i=>{const a=G(i).duel.arena;return a?a.state:(D(i).querySelector('.du-net')||{className:'none'}).className};
+const until=async(f,ms,what)=>{const t=performance.now();while(performance.now()-t<ms){if(f())return Math.round(performance.now()-t);await wait(40)}throw new Error('waited in vain: '+what+' ['+state(0)+' | '+state(1)+']')};
+(async()=>{try{
+  await until(()=>G(0)&&G(1)&&G(0).duel&&G(1).duel,20000,'the two games');
+  for(const i of [0,1]){W(i).addEventListener('error',e=>say('ERROR in '+i+': '+e.message));W(i).addEventListener('unhandledrejection',e=>say('REJECTED in '+i+': '+(e.reason&&e.reason.message)));const s=G(i).store;s.save=()=>{};s.flush=()=>{};s.data.duel.toy=i?'panda':'fox';G(i).openScreen('duel')}
+  await wait(500);
+  for(const i of [0,1]){press(i,'net');await wait(300);if(D(i).querySelector(".du-sheet [data-do='yes']"))press(i,'yes');for(const k of Object.keys(G(i).duel)){const m=G(i).duel[k];if(m&&typeof m==='object'&&typeof m.keep==='function')m.keep=()=>{}}}
+  await wait(1200);say('list: '+(D(0).querySelector('.dn-last')||{}).innerText);
+  for(let k=0;k<2;k++){
+    if(k===0){press(0,'play');await wait(700);press(1,'play')}
+    const met=await until(()=>[0,1].every(i=>G(i).duel.arena),14000,'the meeting');say('met after '+met+' ms');
+    const p=await until(()=>[0,1].every(i=>state(i)==='play'),14000,'the start');say('both play after '+p+' ms');
+    const t=performance.now();let n=0,gap=0;
+    while(performance.now()-t<150000&&![0,1].every(i=>state(i)==='over')){n++;if(n%3===0&&state(0)==='play')G(0).duel.arena.auto();if(n%4===0&&state(1)==='play')G(1).duel.arena.auto();await wait(130)}
+    say('race '+(k+1)+': '+state(0)+' | '+state(1)+' after '+Math.round((performance.now()-t)/1000)+' s');
+    await wait(2500);say('A: '+D(0).querySelector('.du-end').innerText.replace(/\n+/g,' · '));say('B: '+D(1).querySelector('.du-end').innerText.replace(/\n+/g,' · '));
+    if(k===0){for(const i of [0,1]){const b=[...D(i).querySelectorAll('.du-end button')].find(b=>/again|encore|revanche|rejouer/i.test(b.innerText));say('button '+i+': '+(b?b.innerText:'none'));b&&b.click();await wait(900)}}
+  }
+  say('ALL GOOD');
+}catch(e){say('WRONG: '+e.message)}})();
+</script></body></html>

@@ -48,6 +48,12 @@ https://marcio198555.github.io/pt/cartao-musical/
 https://marcio198555.github.io/es/tarjeta-musical/
 https://marcio198555.github.io/de/musikkarte/
 https://marcio198555.github.io/it/biglietto-musicale/
+https://marcio198555.github.io/fr/carte-anniversaire/
+https://marcio198555.github.io/birthday-card/
+https://marcio198555.github.io/pt/cartao-aniversario/
+https://marcio198555.github.io/es/tarjeta-cumpleanos/
+https://marcio198555.github.io/de/geburtstagskarte/
+https://marcio198555.github.io/it/biglietto-compleanno/
 https://marcio198555.github.io/play/
 https://marcio198555.github.io/press/
 https://marcio198555.github.io/made/
